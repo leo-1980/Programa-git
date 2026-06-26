@@ -1,0 +1,3 @@
+git config --global user.name "Jose Leonel Arce Silva"
+git config --global user.email "leonel.arce1@gmail.com"
+git config --global -l
